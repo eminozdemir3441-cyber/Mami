@@ -1,0 +1,16 @@
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace 'com.ornek.uygulama'
+    compileSdk 34
+
+    defaultConfig {
+        applicationId 'com.ornek.uygulama'
+        minSdk 24
+        targetSdk 34
+        versionCode 1
+        versionName '1.0'
+    }
+}
