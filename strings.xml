@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">AutoColor Assistant</string>
+    <string name="accessibility_description">Kullanıcının başlattığı boyama sırasında ekrana dokunma/sürükleme hareketleri göndermek ve ön plandaki uygulamayı doğrulamak için kullanılır.</string>
+</resources>
