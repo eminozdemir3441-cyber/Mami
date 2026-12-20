@@ -23,7 +23,7 @@ jobs:
       - name: Node.js'i hazırla
         uses: actions/setup-node@v5
         with:
-          node-version: '20'
+          node-version: '24'
 
       - name: Gradle ile APK derle
         run: ./gradlew assembleDebug --no-daemon
