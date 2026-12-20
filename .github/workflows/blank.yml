@@ -11,15 +11,19 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
-    - name: Depoyu kontrol et
-      uses: actions/checkout@v4
+      - name: Depoyu kontrol et
+        uses: actions/checkout@v4
 
-    - name: Java'yı hazırla
-      uses: actions/setup-java@v3
-      with:
-        distribution: 'temurin'
-        java-version: '17'
+      - name: Java'yı hazırla
+        uses: actions/setup-java@v5
+        with:
+          distribution: 'temurin'
+          java-version: '17'
 
-    - name: Gradle ile APK derle
-      run: ./gradlew assembleDebug --no-daemon
-      
+      - name: Node.js'i hazırla
+        uses: actions/setup-node@v5
+        with:
+          node-version: '20'
+
+      - name: Gradle ile APK derle
+        run: ./gradlew assembleDebug --no-daemon
